@@ -133,7 +133,7 @@ function smallRightCount(currentTab) {
     } else {
         count.innerText = rejected + ' Jobs';
     }
-}
+};
 
 function deleteJobs() {
     const deleteBtns = document.getElementsByClassName('delete');
