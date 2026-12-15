@@ -61,4 +61,19 @@ function showJobs(selected) {
             'border-slate-200'
         );
     };
+
+    const activeBtn = document.getElementById(selected);
+    activeBtn.classList.remove(
+        'bg-white',
+        'text-slate-500',
+        'border',
+        'border-slate-200'
+    );
+
+    activeBtn.classList.add(
+        'bg-blue-600',
+        'text-white',
+        'shadow-sm',
+        'shadow-blue-600/25'
+    );
 };
