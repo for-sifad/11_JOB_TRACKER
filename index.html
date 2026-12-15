@@ -43,14 +43,14 @@
     <span class="text-[10px] font-medium text-slate-400">8 jobs</span>
   </section>
 
-  <section class="mt-3 flex flex-wrap items-center gap-1.5">
-    <button class="rounded-md bg-blue-600 px-3 py-1.5 text-[10px] font-semibold text-white shadow-sm shadow-blue-600/25">All</button>
-    <button class="rounded-md border border-slate-200 bg-white px-3 py-1.5 text-[10px] font-semibold text-slate-500">Interview</button>
-    <button class="rounded-md border border-slate-200 bg-white px-3 py-1.5 text-[10px] font-semibold text-slate-500">Rejected</button>
+  <section  class="mt-3 flex flex-wrap items-center gap-1.5">
+    <button onclick="showJobs('all')" class="rounded-md bg-blue-600 px-3 py-1.5 text-[10px] font-semibold text-white shadow-sm shadow-blue-600/25">All</button>
+    <button onclick="showJobs('interview')" class="rounded-md border border-slate-200 bg-white px-3 py-1.5 text-[10px] font-semibold text-slate-500">Interview</button>
+    <button onclick="showJobs('rejected')" class="rounded-md border border-slate-200 bg-white px-3 py-1.5 text-[10px] font-semibold text-slate-500">Rejected</button>
   </section>
 
 
-  <section id="jobs" class="mt-3.5 space-y-2">
+  <section class="mt-3.5 space-y-2">
     <article class="rounded-lg border border-slate-200 bg-white px-4 py-3.5">
       <div class="flex items-start justify-between gap-3">
         <div class="min-w-0 flex-1">
@@ -62,7 +62,7 @@
           <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 8v.01M12 12v.01M12 16v.01"/></svg>
         </span>
       </div>
-      <span class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">Not Applied</span>
+      <span id="tag" class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">Not Applied</span>
       <p class="desc mt-1.5 text-[10.5px] leading-relaxed text-slate-500">Build pixel-perfect mobile experiences used by millions of people every day.</p>
       <div class="mt-2.5 flex flex-wrap items-center gap-1.5">
         <span class="chip rounded border border-emerald-200 bg-emerald-50/70 px-2 py-1 text-emerald-600 underline decoration-emerald-300 underline-offset-2">Interview</span>
@@ -81,7 +81,7 @@
           <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 8v.01M12 12v.01M12 16v.01"/></svg>
         </span>
       </div>
-      <span class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">New applicant</span>
+      <span id="tag" class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">Not Applied</span>
       <p class="desc mt-1.5 text-[10.5px] leading-relaxed text-slate-500">Drive building usable, accessible product flows from research to polished UI.</p>
       <div class="mt-2.5 flex flex-wrap items-center gap-1.5">
         <span class="chip rounded border border-emerald-200 bg-emerald-50/70 px-2 py-1 text-emerald-600 underline decoration-emerald-300 underline-offset-2">Full-time</span>
@@ -100,7 +100,7 @@
           <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 8v.01M12 12v.01M12 16v.01"/></svg>
         </span>
       </div>
-      <span class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">New applicant</span>
+      <span id="tag" class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">Not Applied</span>
       <p class="desc mt-1.5 text-[10.5px] leading-relaxed text-slate-500">Design and ship reliable APIs and services for a fast-growing platform.</p>
       <div class="mt-2.5 flex flex-wrap items-center gap-1.5">
         <span class="chip rounded border border-emerald-200 bg-emerald-50/70 px-2 py-1 text-emerald-600 underline decoration-emerald-300 underline-offset-2">Full-time</span>
@@ -119,7 +119,7 @@
           <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 8v.01M12 12v.01M12 16v.01"/></svg>
         </span>
       </div>
-      <span class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">New applicant</span>
+      <span id="tag" class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">Interview</span>
       <p class="desc mt-1.5 text-[10.5px] leading-relaxed text-slate-500">Plan and run qualitative studies that shape the product roadmap.</p>
       <div class="mt-2.5 flex flex-wrap items-center gap-1.5">
         <span class="chip rounded border border-emerald-200 bg-emerald-50/70 px-2 py-1 text-emerald-600 underline decoration-emerald-300 underline-offset-2">Contract</span>
@@ -138,7 +138,7 @@
           <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 8v.01M12 12v.01M12 16v.01"/></svg>
         </span>
       </div>
-      <span class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">New applicant</span>
+      <span id="tag" class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">Interview</span>
       <p class="desc mt-1.5 text-[10.5px] leading-relaxed text-slate-500">Ship accessible, high-performance interfaces with React and TypeScript.</p>
       <div class="mt-2.5 flex flex-wrap items-center gap-1.5">
         <span class="chip rounded border border-emerald-200 bg-emerald-50/70 px-2 py-1 text-emerald-600 underline decoration-emerald-300 underline-offset-2">Full-time</span>
@@ -157,7 +157,7 @@
           <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 8v.01M12 12v.01M12 16v.01"/></svg>
         </span>
       </div>
-      <span class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">New applicant</span>
+      <span id="tag" class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">Interview</span>
       <p class="desc mt-1.5 text-[10.5px] leading-relaxed text-slate-500">Build automated test coverage and keep releases predictable and smooth.</p>
       <div class="mt-2.5 flex flex-wrap items-center gap-1.5">
         <span class="chip rounded border border-emerald-200 bg-emerald-50/70 px-2 py-1 text-emerald-600 underline decoration-emerald-300 underline-offset-2">Contract</span>
@@ -176,7 +176,7 @@
           <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 8v.01M12 12v.01M12 16v.01"/></svg>
         </span>
       </div>
-      <span class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">New applicant</span>
+      <span id="tag" class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">Rejected</span>
       <p class="desc mt-1.5 text-[10.5px] leading-relaxed text-slate-500">Turn product and customer data into models that move the business forward.</p>
       <div class="mt-2.5 flex flex-wrap items-center gap-1.5">
         <span class="chip rounded border border-emerald-200 bg-emerald-50/70 px-2 py-1 text-emerald-600 underline decoration-emerald-300 underline-offset-2">Full-time</span>
@@ -195,7 +195,7 @@
           <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 8v.01M12 12v.01M12 16v.01"/></svg>
         </span>
       </div>
-      <span class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">New applicant</span>
+      <span id="tag" class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">Rejected</span>
       <p class="desc mt-1.5 text-[10.5px] leading-relaxed text-slate-500">Own infrastructure, CI/CD and observability for a platform at scale.</p>
       <div class="mt-2.5 flex flex-wrap items-center gap-1.5">
         <span class="chip rounded border border-emerald-200 bg-emerald-50/70 px-2 py-1 text-emerald-600 underline decoration-emerald-300 underline-offset-2">Full-time</span>
@@ -204,6 +204,8 @@
     </article>
 
   </section>
+
+  <script src="./script.js"></script>
 </div>
 
 </body>

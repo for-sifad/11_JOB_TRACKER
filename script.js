@@ -1,0 +1,64 @@
+function showJobs(selected) {
+    const jobTags = document.querySelectorAll('#tag');
+    const tags = [...jobTags];
+
+    let newJobs = tags;
+
+    if (selected === 'all') {
+        const jobs = document.getElementsByTagName('article');
+        for (const job of jobs) {
+            job.style.display = 'none';
+        };
+
+        for (const job of newJobs) {
+            const applications = job.parentElement;
+            applications.style.display = 'block';
+        };
+    };
+
+    const interviwedJobs = tags.filter(job => job.innerText.toLowerCase() == 'Interview'.toLowerCase());
+
+    if (selected === 'interview') {
+        const jobs = document.getElementsByTagName('article');
+        for (const job of jobs) {
+            job.style.display = 'none';
+        };
+
+        for (const job of interviwedJobs) {
+            const applications = job.parentElement;
+            applications.style.display = 'block';
+        };
+    };
+
+    const rejectedJobs = tags.filter(job => job.innerText.toLowerCase() == 'Rejected'.toLowerCase());
+
+    if (selected === 'rejected') {
+        const jobs = document.getElementsByTagName('article');
+        for (const job of jobs) {
+            job.style.display = 'none';
+        };
+
+        for (const job of rejectedJobs) {
+            const applications = job.parentElement;
+            applications.style.display = 'block';
+        };
+    };
+
+    const buttons = document.querySelectorAll('#tabs button');
+
+    for (const button of buttons) {
+        button.classList.remove(
+            'bg-blue-600',
+            'text-white',
+            'shadow-sm',
+            'shadow-blue-600/25'
+        );
+
+        button.classList.add(
+            'bg-white',
+            'text-slate-500',
+            'border',
+            'border-slate-200'
+        );
+    };
+};
