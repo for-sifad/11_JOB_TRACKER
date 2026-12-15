@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Job Application Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+<style>
+  html, body { font-family: 'Inter', ui-sans-serif, system-ui, sans-serif; }
+  body { background: #f8fafc; color: #64748b; }
+  .navy { color: #0b2e56; }
+  .desc { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .chip { font-size: 9px; line-height: 1; letter-spacing: .04em; font-weight: 700; text-transform: uppercase; }
+</style>
+</head>
+<body class="min-h-screen antialiased">
+
+<div class="mx-auto w-full max-w-3xl px-5 py-8 sm:px-8">
+  <h1 class="navy text-[19px] font-bold tracking-tight">Job Application Tracker</h1>
+
+  <section class="mt-4 grid grid-cols-3 gap-2.5">
+    <div class="rounded-lg border border-slate-200 bg-white px-3.5 py-3">
+      <p class="text-[10px] font-medium text-slate-400">Total</p>
+      <p class="navy mt-1.5 text-[22px] font-bold leading-none">8</p>
+    </div>
+    <div class="rounded-lg border border-slate-200 bg-white px-3.5 py-3">
+      <p class="text-[10px] font-medium text-slate-400">Inteview</p>
+      <p class="mt-1.5 text-[22px] font-bold leading-none text-emerald-500">0</p>
+    </div>
+    <div class="rounded-lg border border-slate-200 bg-white px-3.5 py-3">
+      <p class="text-[10px] font-medium text-slate-400">Rejected</p>
+      <p class="mt-1.5 text-[22px] font-bold leading-none text-rose-500">0</p>
+    </div>
+  </section>
+
+  <section class="mt-6 flex items-center justify-between">
+    <h2 class="navy text-[13.5px] font-bold">Available Jobs</h2>
+    <span class="text-[10px] font-medium text-slate-400">8 jobs</span>
+  </section>
+
+  <section class="mt-3 flex flex-wrap items-center gap-1.5">
+    <button class="rounded-md bg-blue-600 px-3 py-1.5 text-[10px] font-semibold text-white shadow-sm shadow-blue-600/25">All</button>
+    <button class="rounded-md border border-slate-200 bg-white px-3 py-1.5 text-[10px] font-semibold text-slate-500">Interview</button>
+    <button class="rounded-md border border-slate-200 bg-white px-3 py-1.5 text-[10px] font-semibold text-slate-500">Rejected</button>
+  </section>
+
+
+  <section id="jobs" class="mt-3.5 space-y-2">
+    <article class="rounded-lg border border-slate-200 bg-white px-4 py-3.5">
+      <div class="flex items-start justify-between gap-3">
+        <div class="min-w-0 flex-1">
+          <h3 class="navy truncate text-[13px] font-semibold leading-snug">React Native Developer</h3>
+          <p class="mt-0.5 truncate text-[10.5px] text-slate-400">Apple Systems</p>
+          <p class="mt-1 truncate text-[10.5px] text-slate-400">Remote · Full-time · $150,000 – $180,000</p>
+        </div>
+        <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-slate-200 text-slate-400">
+          <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 8v.01M12 12v.01M12 16v.01"/></svg>
+        </span>
+      </div>
+      <span class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">Not Applied</span>
+      <p class="desc mt-1.5 text-[10.5px] leading-relaxed text-slate-500">Build pixel-perfect mobile experiences used by millions of people every day.</p>
+      <div class="mt-2.5 flex flex-wrap items-center gap-1.5">
+        <span class="chip rounded border border-emerald-200 bg-emerald-50/70 px-2 py-1 text-emerald-600 underline decoration-emerald-300 underline-offset-2">Interview</span>
+        <span class="chip rounded border border-rose-200 bg-rose-50/70 px-2 py-1 text-rose-500 underline decoration-rose-300 underline-offset-2">Rejected</span>
+      </div>
+    </article>
+
+    <article class="rounded-lg border border-slate-200 bg-white px-4 py-3.5">
+      <div class="flex items-start justify-between gap-3">
+        <div class="min-w-0 flex-1">
+          <h3 class="navy truncate text-[13px] font-semibold leading-snug">Mid-Level Product Designer</h3>
+          <p class="mt-0.5 truncate text-[10.5px] text-slate-400">WellFlow Agency</p>
+          <p class="mt-1 truncate text-[10.5px] text-slate-400">Los Angeles, CA · Full-time · $120,000 – $150,000</p>
+        </div>
+        <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-slate-200 text-slate-400">
+          <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 8v.01M12 12v.01M12 16v.01"/></svg>
+        </span>
+      </div>
+      <span class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">New applicant</span>
+      <p class="desc mt-1.5 text-[10.5px] leading-relaxed text-slate-500">Drive building usable, accessible product flows from research to polished UI.</p>
+      <div class="mt-2.5 flex flex-wrap items-center gap-1.5">
+        <span class="chip rounded border border-emerald-200 bg-emerald-50/70 px-2 py-1 text-emerald-600 underline decoration-emerald-300 underline-offset-2">Full-time</span>
+        <span class="chip rounded border border-rose-200 bg-rose-50/70 px-2 py-1 text-rose-500 underline decoration-rose-300 underline-offset-2">9 days left</span>
+      </div>
+    </article>
+
+    <article class="rounded-lg border border-slate-200 bg-white px-4 py-3.5">
+      <div class="flex items-start justify-between gap-3">
+        <div class="min-w-0 flex-1">
+          <h3 class="navy truncate text-[13px] font-semibold leading-snug">Backend Developer</h3>
+          <p class="mt-0.5 truncate text-[10.5px] text-slate-400">NexaByte Solutions</p>
+          <p class="mt-1 truncate text-[10.5px] text-slate-400">Remote · Full-time · $130,000 – $160,000</p>
+        </div>
+        <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-slate-200 text-slate-400">
+          <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 8v.01M12 12v.01M12 16v.01"/></svg>
+        </span>
+      </div>
+      <span class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">New applicant</span>
+      <p class="desc mt-1.5 text-[10.5px] leading-relaxed text-slate-500">Design and ship reliable APIs and services for a fast-growing platform.</p>
+      <div class="mt-2.5 flex flex-wrap items-center gap-1.5">
+        <span class="chip rounded border border-emerald-200 bg-emerald-50/70 px-2 py-1 text-emerald-600 underline decoration-emerald-300 underline-offset-2">Full-time</span>
+        <span class="chip rounded border border-rose-200 bg-rose-50/70 px-2 py-1 text-rose-500 underline decoration-rose-300 underline-offset-2">21 days left</span>
+      </div>
+    </article>
+
+    <article class="rounded-lg border border-slate-200 bg-white px-4 py-3.5">
+      <div class="flex items-start justify-between gap-3">
+        <div class="min-w-0 flex-1">
+          <h3 class="navy truncate text-[13px] font-semibold leading-snug">UX Researcher</h3>
+          <p class="mt-0.5 truncate text-[10.5px] text-slate-400">ProductLab</p>
+          <p class="mt-1 truncate text-[10.5px] text-slate-400">Remote · Contract · $90,000 – $110,000</p>
+        </div>
+        <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-slate-200 text-slate-400">
+          <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 8v.01M12 12v.01M12 16v.01"/></svg>
+        </span>
+      </div>
+      <span class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">New applicant</span>
+      <p class="desc mt-1.5 text-[10.5px] leading-relaxed text-slate-500">Plan and run qualitative studies that shape the product roadmap.</p>
+      <div class="mt-2.5 flex flex-wrap items-center gap-1.5">
+        <span class="chip rounded border border-emerald-200 bg-emerald-50/70 px-2 py-1 text-emerald-600 underline decoration-emerald-300 underline-offset-2">Contract</span>
+        <span class="chip rounded border border-rose-200 bg-rose-50/70 px-2 py-1 text-rose-500 underline decoration-rose-300 underline-offset-2">7 days left</span>
+      </div>
+    </article>
+
+    <article class="rounded-lg border border-slate-200 bg-white px-4 py-3.5">
+      <div class="flex items-start justify-between gap-3">
+        <div class="min-w-0 flex-1">
+          <h3 class="navy truncate text-[13px] font-semibold leading-snug">Frontend Engineer</h3>
+          <p class="mt-0.5 truncate text-[10.5px] text-slate-400">Momentum Labs</p>
+          <p class="mt-1 truncate text-[10.5px] text-slate-400">Austin, TX · Full-time · $140,000 – $170,000</p>
+        </div>
+        <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-slate-200 text-slate-400">
+          <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 8v.01M12 12v.01M12 16v.01"/></svg>
+        </span>
+      </div>
+      <span class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">New applicant</span>
+      <p class="desc mt-1.5 text-[10.5px] leading-relaxed text-slate-500">Ship accessible, high-performance interfaces with React and TypeScript.</p>
+      <div class="mt-2.5 flex flex-wrap items-center gap-1.5">
+        <span class="chip rounded border border-emerald-200 bg-emerald-50/70 px-2 py-1 text-emerald-600 underline decoration-emerald-300 underline-offset-2">Full-time</span>
+        <span class="chip rounded border border-rose-200 bg-rose-50/70 px-2 py-1 text-rose-500 underline decoration-rose-300 underline-offset-2">12 days left</span>
+      </div>
+    </article>
+
+    <article class="rounded-lg border border-slate-200 bg-white px-4 py-3.5">
+      <div class="flex items-start justify-between gap-3">
+        <div class="min-w-0 flex-1">
+          <h3 class="navy truncate text-[13px] font-semibold leading-snug">QA Engineer</h3>
+          <p class="mt-0.5 truncate text-[10.5px] text-slate-400">DevHive</p>
+          <p class="mt-1 truncate text-[10.5px] text-slate-400">Remote · Contract · $70,000 – $90,000</p>
+        </div>
+        <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-slate-200 text-slate-400">
+          <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 8v.01M12 12v.01M12 16v.01"/></svg>
+        </span>
+      </div>
+      <span class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">New applicant</span>
+      <p class="desc mt-1.5 text-[10.5px] leading-relaxed text-slate-500">Build automated test coverage and keep releases predictable and smooth.</p>
+      <div class="mt-2.5 flex flex-wrap items-center gap-1.5">
+        <span class="chip rounded border border-emerald-200 bg-emerald-50/70 px-2 py-1 text-emerald-600 underline decoration-emerald-300 underline-offset-2">Contract</span>
+        <span class="chip rounded border border-rose-200 bg-rose-50/70 px-2 py-1 text-rose-500 underline decoration-rose-300 underline-offset-2">18 days left</span>
+      </div>
+    </article>
+
+    <article class="rounded-lg border border-slate-200 bg-white px-4 py-3.5">
+      <div class="flex items-start justify-between gap-3">
+        <div class="min-w-0 flex-1">
+          <h3 class="navy truncate text-[13px] font-semibold leading-snug">Data Scientist</h3>
+          <p class="mt-0.5 truncate text-[10.5px] text-slate-400">InsightAI</p>
+          <p class="mt-1 truncate text-[10.5px] text-slate-400">New York, NY · Full-time · $150,000 – $190,000</p>
+        </div>
+        <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-slate-200 text-slate-400">
+          <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 8v.01M12 12v.01M12 16v.01"/></svg>
+        </span>
+      </div>
+      <span class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">New applicant</span>
+      <p class="desc mt-1.5 text-[10.5px] leading-relaxed text-slate-500">Turn product and customer data into models that move the business forward.</p>
+      <div class="mt-2.5 flex flex-wrap items-center gap-1.5">
+        <span class="chip rounded border border-emerald-200 bg-emerald-50/70 px-2 py-1 text-emerald-600 underline decoration-emerald-300 underline-offset-2">Full-time</span>
+        <span class="chip rounded border border-rose-200 bg-rose-50/70 px-2 py-1 text-rose-500 underline decoration-rose-300 underline-offset-2">5 days left</span>
+      </div>
+    </article>
+
+    <article class="rounded-lg border border-slate-200 bg-white px-4 py-3.5">
+      <div class="flex items-start justify-between gap-3">
+        <div class="min-w-0 flex-1">
+          <h3 class="navy truncate text-[13px] font-semibold leading-snug">DevOps Engineer</h3>
+          <p class="mt-0.5 truncate text-[10.5px] text-slate-400">CloudCore Industries</p>
+          <p class="mt-1 truncate text-[10.5px] text-slate-400">San Francisco, CA · Full-time · $140,000 – $175,000</p>
+        </div>
+        <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-slate-200 text-slate-400">
+          <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 8v.01M12 12v.01M12 16v.01"/></svg>
+        </span>
+      </div>
+      <span class="chip mt-2 inline-block rounded bg-blue-50 px-2 py-1 text-blue-600">New applicant</span>
+      <p class="desc mt-1.5 text-[10.5px] leading-relaxed text-slate-500">Own infrastructure, CI/CD and observability for a platform at scale.</p>
+      <div class="mt-2.5 flex flex-wrap items-center gap-1.5">
+        <span class="chip rounded border border-emerald-200 bg-emerald-50/70 px-2 py-1 text-emerald-600 underline decoration-emerald-300 underline-offset-2">Full-time</span>
+        <span class="chip rounded border border-rose-200 bg-rose-50/70 px-2 py-1 text-rose-500 underline decoration-rose-300 underline-offset-2">30 days left</span>
+      </div>
+    </article>
+
+  </section>
+</div>
+
+</body>
+</html>
