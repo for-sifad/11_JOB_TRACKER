@@ -63,6 +63,7 @@ function showJobs(selected) {
     };
 
     const activeBtn = document.getElementById(selected);
+
     activeBtn.classList.remove(
         'bg-white',
         'text-slate-500',
@@ -77,3 +78,17 @@ function showJobs(selected) {
         'shadow-blue-600/25'
     );
 };
+
+function changeStatus(classname, status) {
+    const buttons = document.getElementsByClassName(classname);
+
+    for (const btn of buttons) {
+        btn.addEventListener('click', function (e) {
+            const tag = e.target.parentElement.parentElement.querySelector('#tag');
+            tag.innerText = status;
+        });
+    };
+};
+
+changeStatus('make-interview', 'Interview')
+changeStatus('make-rejected', 'Rejected')
