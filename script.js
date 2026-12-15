@@ -2,7 +2,7 @@ let currentTab = 'all';
 
 function showJobs(selected) {
     currentTab = selected;
-    const jobTags = document.querySelectorAll('#tag');
+    const jobTags = document.querySelectorAll('.tag');
     const tags = [...jobTags];
 
     let newJobs = tags;
@@ -89,10 +89,10 @@ function countArticles() {
     const articlesArray = [...articles];
     const allArticles = articlesArray.length;
 
-    const interviewArray = articlesArray.filter(article => article.querySelector('#tag').innerText.toLowerCase() == 'Interview'.toLowerCase());
+    const interviewArray = articlesArray.filter(article => article.querySelector('.tag').innerText.toLowerCase() == 'Interview'.toLowerCase());
     const interview = interviewArray.length;
 
-    const rejectedArray = articlesArray.filter(article => article.querySelector('#tag').innerText.toLowerCase() == 'Rejected'.toLowerCase());
+    const rejectedArray = articlesArray.filter(article => article.querySelector('.tag').innerText.toLowerCase() == 'Rejected'.toLowerCase());
     const rejected = rejectedArray.length;
 
     document.getElementById('total').innerText = allArticles;
@@ -105,7 +105,7 @@ function changeStatus(classname, status) {
 
     for (const btn of buttons) {
         btn.addEventListener('click', function (e) {
-            const tag = e.target.parentElement.parentElement.querySelector('#tag');
+            const tag = e.target.parentElement.parentElement.querySelector('.tag');
             tag.innerText = status;
             countArticles();
             showJobs(currentTab);
@@ -120,10 +120,10 @@ function smallRightCount(currentTab) {
     const articlesArray = [...articles];
     const allArticles = articlesArray.length;
 
-    const interviewArray = articlesArray.filter(article => article.querySelector('#tag').innerText.toLowerCase() == 'Interview'.toLowerCase());
+    const interviewArray = articlesArray.filter(article => article.querySelector('.tag').innerText.toLowerCase() == 'Interview'.toLowerCase());
     const interview = interviewArray.length;
 
-    const rejectedArray = articlesArray.filter(article => article.querySelector('#tag').innerText.toLowerCase() == 'Rejected'.toLowerCase());
+    const rejectedArray = articlesArray.filter(article => article.querySelector('.tag').innerText.toLowerCase() == 'Rejected'.toLowerCase());
     const rejected = rejectedArray.length;
 
     if (currentTab === 'all') {
@@ -135,7 +135,22 @@ function smallRightCount(currentTab) {
     }
 }
 
+function deleteJobs() {
+    const deleteBtns = document.getElementsByClassName('delete');
+
+    for (const btn of deleteBtns) {
+        btn.addEventListener('click', function (e) {
+            const deleteArticle = e.target.closest('article');
+            deleteArticle.remove();
+            countArticles();
+            showJobs(currentTab);
+        });
+    };
+};
+
+
 showJobs('all');
+countArticles();
 changeStatus('make-interview', 'Interview');
 changeStatus('make-rejected', 'Rejected');
-countArticles();
+deleteJobs();
