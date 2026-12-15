@@ -1,4 +1,5 @@
 function showJobs(selected) {
+    currentTab = selected;
     const jobTags = document.querySelectorAll('#tag');
     const tags = [...jobTags];
 
@@ -79,6 +80,22 @@ function showJobs(selected) {
     );
 };
 
+function CountArticles() {
+    const articles = document.querySelectorAll('#articles article');
+    const articlesArray = [...articles];
+    const allArticles = articlesArray.length;
+
+    const interviewArray = articlesArray.filter(article => article.querySelector('#tag').innerText.toLowerCase() == 'Interview'.toLowerCase());
+    const interview = interviewArray.length;
+
+    const rejectedArray = articlesArray.filter(article => article.querySelector('#tag').innerText.toLowerCase() == 'Rejected'.toLowerCase());
+    const rejected = rejectedArray.length;
+
+    document.getElementById('total').innerText = allArticles;
+    document.getElementById('interview-count').innerText = interview;
+    document.getElementById('rejected-count').innerText = rejected;
+};
+
 function changeStatus(classname, status) {
     const buttons = document.getElementsByClassName(classname);
 
@@ -86,9 +103,12 @@ function changeStatus(classname, status) {
         btn.addEventListener('click', function (e) {
             const tag = e.target.parentElement.parentElement.querySelector('#tag');
             tag.innerText = status;
+            CountArticles();
+            showJobs(currentTab);
         });
     };
 };
 
-changeStatus('make-interview', 'Interview')
-changeStatus('make-rejected', 'Rejected')
+CountArticles();
+changeStatus('make-interview', 'Interview');
+changeStatus('make-rejected', 'Rejected');
